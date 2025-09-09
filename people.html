@@ -1,0 +1,678 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>แบบทดสอบ: ประชากรและกลุ่มตัวอย่าง</title>
+    <style>
+        body {
+            font-family: 'Sarabun', sans-serif;
+            background-color: #f0f2f5;
+            color: #333;
+            line-height: 1.7;
+            margin: 0;
+            padding: 20px;
+        }
+        .quiz-container {
+            max-width: 900px;
+            margin: auto;
+            background: #fff;
+            padding: 25px 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        h1 {
+            text-align: center;
+            color: #1d3557;
+            margin-bottom: 30px;
+        }
+        .question-block {
+            margin-bottom: 30px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid #e0e0e0;
+        }
+        .question-block:last-child {
+            border-bottom: none;
+        }
+        .question-block p {
+            font-weight: 600;
+            font-size: 1.1em;
+            margin-bottom: 15px;
+        }
+        ul {
+            list-style: none;
+            padding: 0;
+        }
+        li {
+            padding: 10px 15px;
+            margin: 6px 0;
+            border-radius: 8px;
+            border: 1px solid #ddd;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        label {
+             cursor: pointer;
+             display: flex;
+             align-items: center;
+        }
+        input[type="radio"] {
+            margin-right: 12px;
+            transform: scale(1.1);
+        }
+        .button-container {
+            text-align: center;
+            margin-top: 30px;
+        }
+        button {
+            background-color: #457b9d;
+            color: white;
+            padding: 14px 30px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 18px;
+            font-weight: bold;
+            transition: background-color 0.3s ease;
+        }
+        button:hover {
+            background-color: #1d3557;
+        }
+        #results {
+            margin-top: 35px;
+            padding: 20px;
+            text-align: center;
+            font-size: 1.3em;
+            font-weight: bold;
+            border-radius: 8px;
+            background-color: #e9c46a;
+            color: #264653;
+        }
+        .explanation {
+             display: none; /* Hide by default */
+             margin-top: 10px;
+             padding: 10px;
+             background-color: #f1faee;
+             border-left: 4px solid #2a9d8f;
+             font-size: 0.95em;
+             border-radius: 0 4px 4px 0;
+        }
+        .correct {
+            background-color: #d1e7dd;
+            border-color: #28a745;
+        }
+        .incorrect {
+            background-color: #f8d7da;
+            border-color: #dc3545;
+        }
+    </style>
+</head>
+<body>
+
+<div class="quiz-container">
+    <h1>แบบทดสอบความเข้าใจ: ประชากรและกลุ่มตัวอย่าง</h1>
+    <form id="quizForm">
+        <div class="question-block">
+            <p>1. [cite_start]"ประชากร" (Population) ในความหมายของการวิจัยคืออะไร [cite: 221]</p>
+            <ul>
+                <li><label><input type="radio" name="q1" value="a"> สมาชิกบางส่วนที่ผู้วิจัยต้องการศึกษา</label></li>
+                <li><label><input type="radio" name="q1" value="b"> สมาชิกทุกหน่วยที่อยู่ในกรอบที่ผู้วิจัยต้องการศึกษา</label></li>
+                <li><label><input type="radio" name="q1" value="c"> กลุ่มคน สัตว์ หรือสิ่งของใดๆ ก็ได้</label></li>
+                <li><label><input type="radio" name="q1" value="d"> จำนวนผู้ให้ข้อมูลทั้งหมดในงานวิจัย</label></li>
+            </ul>
+            [cite_start]<div class="explanation"><b>เฉลย (b):</b> ประชากรหมายถึงสมาชิก "ทุกหน่วย" ที่ผู้วิจัยสนใจศึกษาทั้งหมด ไม่ใช่แค่บางส่วน [cite: 221]</div>
+        </div>
+        <div class="question-block">
+            <p>2. [cite_start]ข้อใดคือตัวอย่างของ "ประชากรจำกัด" (Finite population) [cite: 225]</p>
+            <ul>
+                <li><label><input type="radio" name="q2" value="a"> จำนวนปลาทั้งหมดในแม่น้ำเจ้าพระยา</label></li>
+                <li><label><input type="radio" name="q2" value="b"> จำนวนแบคทีเรียในอากาศ</label></li>
+                <li><label><input type="radio" name="q2" value="c"> จำนวนนิสิตมหาวิทยาลัยบูรพา ปีการศึกษา 2568</label></li>
+                <li><label><input type="radio" name="q2" value="d"> จำนวนดาวฤกษ์ในกาแล็กซีทางช้างเผือก</label></li>
+            </ul>
+            [cite_start]<div class="explanation"><b>เฉลย (c):</b> ประชากรจำกัดคือประชากรที่สามารถนับจำนวนที่แน่นอนได้ ซึ่งจำนวนนิสิตในมหาวิทยาลัยเป็นสิ่งที่สามารถระบุจำนวนได้ [cite: 225]</div>
+        </div>
+        <div class="question-block">
+            <p>3. [cite_start]"กลุ่มตัวอย่าง" (Sample) แตกต่างจาก "ประชากร" อย่างไร [cite: 221, 228]</p>
+            <ul>
+                <li><label><input type="radio" name="q3" value="a"> กลุ่มตัวอย่างมีขนาดใหญ่กว่าประชากรเสมอ</label></li>
+                <li><label><input type="radio" name="q3" value="b"> กลุ่มตัวอย่างคือสมาชิกบางส่วนของประชากร แต่ประชากรคือสมาชิกทั้งหมด</label></li>
+                <li><label><input type="radio" name="q3" value="c"> กลุ่มตัวอย่างและประชากรมีความหมายเหมือนกัน</label></li>
+                <li><label><input type="radio" name="q3" value="d"> ประชากรใช้ในการวิจัยเชิงคุณภาพ กลุ่มตัวอย่างใช้ในเชิงปริมาณ</label></li>
+            </ul>
+            [cite_start]<div class="explanation"><b>เฉลย (b):</b> กลุ่มตัวอย่างคือสมาชิก "บางส่วน" ที่ถูกเลือกมาจากประชากรซึ่งเป็นสมาชิก "ทั้งหมด" ที่เราสนใจศึกษา [cite: 221, 228]</div>
+        </div>
+        <div class="question-block">
+            <p>4. [cite_start]เป้าหมายหลักของการเลือกกลุ่มตัวอย่างคืออะไร [cite: 231]</p>
+            <ul>
+                <li><label><input type="radio" name="q4" value="a"> เพื่อลดค่าใช้จ่ายในการวิจัยให้ได้มากที่สุด</label></li>
+                <li><label><input type="radio" name="q4" value="b"> เพื่อให้ได้กลุ่มตัวอย่างที่เป็นตัวแทนของประชากรอย่างแท้จริง</label></li>
+                <li><label><input type="radio" name="q4" value="c"> เพื่อให้เก็บข้อมูลได้สะดวกและรวดเร็วที่สุด</label></li>
+                <li><label><input type="radio" name="q4" value="d"> เพื่อให้ได้จำนวนคนตามที่กำหนดไว้ในโครงการวิจัย</label></li>
+            </ul>
+            [cite_start]<div class="explanation"><b>เฉลย (b):</b> หัวใจสำคัญของการเลือกกลุ่มตัวอย่างคือการได้มาซึ่งกลุ่มที่เป็นตัวแทนที่ดีของประชากร เพื่อให้ผลการวิจัยสามารถอ้างอิงกลับไปยังประชากรทั้งหมดได้ [cite: 231]</div>
+        </div>
+        <div class="question-block">
+            <p>5. [cite_start]"Sampling error" หรือความคลาดเคลื่อนในการเลือกกลุ่มตัวอย่าง เกิดขึ้นเมื่อใด [cite: 232, 253]</p>
+            <ul>
+                <li><label><input type="radio" name="q5" value="a"> เมื่อกลุ่มตัวอย่างที่ได้มาไม่ได้เป็นตัวแทนที่แท้จริงของประชากร</label></li>
+                <li><label><input type="radio" name="q5" value="b"> เมื่อผู้วิจัยใช้เครื่องมือวัดที่ไม่มีคุณภาพ</label></li>
+                <li><label><input type="radio" name="q5" value="c"> เมื่อมีการคีย์ข้อมูลผิดพลาด</label></li>
+                <li><label><input type="radio" name="q5" value="d"> เมื่อขนาดกลุ่มตัวอย่างมีขนาดใหญ่เกินไป</label></li>
+            </ul>
+            [cite_start]<div class="explanation"><b>เฉลย (a):</b> ความคลาดเคลื่อนนี้เกิดขึ้นจากกระบวนการเลือกกลุ่มตัวอย่างโดยตรง เมื่อกลุ่มตัวอย่างที่เลือกมามีลักษณะไม่เหมือนกับประชากรโดยรวม [cite: 232, 253]</div>
+        </div>
+        <div class="question-block">
+            <p>6. [cite_start]ค่าที่คำนวณได้จาก "ประชากร" เรียกว่าอะไร [cite: 241, 250]</p>
+            <ul>
+                <li><label><input type="radio" name="q6" value="a"> ค่าสถิติ (Statistics)</label></li>
+                <li><label><input type="radio" name="q6" value="b"> ค่าพารามิเตอร์ (Parameter)</label></li>
+                <li><label><input type="radio" name="q6" value="c"> ค่าความคลาดเคลื่อน (Error)</label></li>
+                <li><label><input type="radio" name="q6" value="d"> ค่าตัวแทน (Representative value)</label></li>
+            </ul>
+            [cite_start]<div class="explanation"><b>เฉลย (b):</b> ค่าพารามิเตอร์ คือค่าที่อธิบายคุณลักษณะของประชากรทั้งหมด เช่น ค่าเฉลี่ยของประชากร (μ) [cite: 241, 250]</div>
+        </div>
+        <div class="question-block">
+            <p>7. [cite_start]ค่าที่คำนวณได้จาก "กลุ่มตัวอย่าง" เรียกว่าอะไร [cite: 245, 250]</p>
+            <ul>
+                <li><label><input type="radio" name="q7" value="a"> ค่าสถิติ (Statistics)</label></li>
+                <li><label><input type="radio" name="q7" value="b"> ค่าพารามิเตอร์ (Parameter)</label></li>
+                <li><label><input type="radio" name="q7" value="c"> ค่าความน่าจะเป็น (Probability)</label></li>
+                <li><label><input type="radio" name="q7" value="d"> ค่าอ้างอิง (Reference value)</label></li>
+            </ul>
+            [cite_start]<div class="explanation"><b>เฉลย (a):</b> ค่าสถิติ คือค่าที่คำนวณจากข้อมูลของกลุ่มตัวอย่าง เพื่อใช้ประมาณค่าพารามิเตอร์ของประชากร เช่น ค่าเฉลี่ยของกลุ่มตัวอย่าง (x̄) [cite: 245, 250]</div>
+        </div>
+        <div class="question-block">
+            <p>8. [cite_start]หลักการ "ความเป็นตัวแทน" (Representativeness) หมายถึงอะไร [cite: 255]</p>
+            <ul>
+                <li><label><input type="radio" name="q8" value="a"> กลุ่มตัวอย่างต้องมีขนาดใหญ่ที่สุดเท่าที่จะทำได้</label></li>
+                <li><label><input type="radio" name="q8" value="b"> กลุ่มตัวอย่างต้องมาจากสถานที่เดียวกับผู้วิจัย</label></li>
+                <li><label><input type="radio" name="q8" value="c"> กลุ่มตัวอย่างต้องมีคุณลักษณะเหมือนหรือใกล้เคียงกับประชากร</label></li>
+                <li><label><input type="radio" name="q8" value="d"> กลุ่มตัวอย่างต้องยินดีเข้าร่วมการวิจัย</label></li>
+            </ul>
+            [cite_start]<div class="explanation"><b>เฉลย (c):</b> ความเป็นตัวแทนคือการที่กลุ่มตัวอย่างสะท้อนคุณลักษณะที่สำคัญของประชากรได้ครบถ้วน ทำให้ผลการวิจัยน่าเชื่อถือ [cite: 255]</div>
+        </div>
+        <div class="question-block">
+            <p>9. [cite_start]หลักการ "ความเพียงพอ" (Sufficiency) เกี่ยวข้องกับเรื่องใดมากที่สุด [cite: 257]</p>
+            <ul>
+                <li><label><input type="radio" name="q9" value="a"> คุณลักษณะของกลุ่มตัวอย่าง</label></li>
+                <li><label><input type="radio" name="q9" value="b"> ขนาดของกลุ่มตัวอย่าง</label></li>
+                <li><label><input type="radio" name="q9" value="c"> วิธีการเลือกกลุ่มตัวอย่าง</label></li>
+                <li><label><input type="radio" name="q9" value="d"> งบประมาณการวิจัย</label></li>
+            </ul>
+            [cite_start]<div class="explanation"><b>เฉลย (b):</b> ความเพียงพอหมายถึงการมีขนาดกลุ่มตัวอย่างที่มากพอที่จะทำให้ผลการวิเคราะห์ทางสถิติมีความน่าเชื่อถือและสามารถอ้างอิงไปยังประชากรได้ [cite: 257]</div>
+        </div>
+        <div class="question-block">
+            <p>10. [cite_start]ข้อใดไม่ใช่ลักษณะของกลุ่มตัวอย่างที่ดี [cite: 259, 260]</p>
+            <ul>
+                <li><label><input type="radio" name="q10" value="a"> เป็นตัวแทนที่ดีของประชากร</label></li>
+                <li><label><input type="radio" name="q10" value="b"> มีจำนวนที่เหมาะสม</label></li>
+                <li><label><input type="radio" name="q10" value="c"> ได้มาอย่างมีหลักเกณฑ์ ปราศจากอคติ</label></li>
+                <li><label><input type="radio" name="q10" value="d"> เป็นกลุ่มที่ให้ข้อมูลได้ง่ายและสะดวกที่สุด</label></li>
+            </ul>
+            [cite_start]<div class="explanation"><b>เฉลย (d):</b> การเลือกกลุ่มตัวอย่างที่สะดวกที่สุดอาจทำให้เกิดความลำเอียง (Bias) และไม่ได้เป็นตัวแทนที่ดีของประชากร ซึ่งขัดกับหลักการของกลุ่มตัวอย่างที่ดี [cite: 259, 260]</div>
+        </div>
+        <div class="question-block">
+            <p>11. [cite_start]ขั้นตอนแรกสุดในการเลือกกลุ่มตัวอย่างคืออะไร [cite: 262]</p>
+            <ul>
+                <li><label><input type="radio" name="q11" value="a"> กำหนดขนาดกลุ่มตัวอย่าง</label></li>
+                <li><label><input type="radio" name="q11" value="b"> กำหนดจุดประสงค์ของการวิจัยให้ชัดเจน</label></li>
+                <li><label><input type="radio" name="q11" value="c"> เลือกวิธีการสุ่ม</label></li>
+                <li><label><input type="radio" name="q11" value="d"> จัดทำกรอบการสุ่ม</label></li>
+            </ul>
+            [cite_start]<div class="explanation"><b>เฉลย (b):</b> ต้องรู้เป้าหมายของการวิจัยก่อนเสมอว่าต้องการศึกษาอะไร กับใคร เพื่อที่จะสามารถนิยามประชากรและดำเนินการในขั้นตอนต่อไปได้อย่างถูกต้อง [cite: 262]</div>
+        </div>
+        <div class="question-block">
+            <p>12. [cite_start]"กรอบการสุ่ม" (Sampling frame) คืออะไร [cite: 276]</p>
+            <ul>
+                <li><label><input type="radio" name="q12" value="a"> ขอบเขตพื้นที่ที่ใช้ในการวิจัย</label></li>
+                <li><label><input type="radio" name="q12" value="b"> บัญชีรายชื่อของสมาชิกทั้งหมดในประชากร</label></li>
+                <li><label><input type="radio" name="q12" value="c"> เกณฑ์การคัดเลือกกลุ่มตัวอย่าง</label></li>
+                <li><label><input type="radio" name="q12" value="d"> จำนวนกลุ่มตัวอย่างที่ต้องการ</label></li>
+            </ul>
+            [cite_start]<div class="explanation"><b>เฉลย (b):</b> กรอบการสุ่มคือรายการทั้งหมดของหน่วยการสุ่มในประชากร เช่น ทะเบียนรายชื่อนักเรียนทั้งหมดในโรงเรียน เพื่อใช้เป็นฐานในการสุ่มตัวอย่าง [cite: 276]</div>
+        </div>
+        <div class="question-block">
+            <p>13. [cite_start]เทคนิคการเลือกกลุ่มตัวอย่างโดยทั่วไปแบ่งได้เป็นกี่วิธีหลักๆ [cite: 283]</p>
+            <ul>
+                <li><label><input type="radio" name="q13" value="a"> 1 วิธี คือ การสุ่มอย่างเดียว</label></li>
+                <li><label><input type="radio" name="q13" value="b"> 2 วิธี คือ แบบใช้และไม่ใช้หลักความน่าจะเป็น</label></li>
+                <li><label><input type="radio" name="q13" value="c"> 3 วิธี คือ แบบง่าย แบบระบบ และแบบแบ่งชั้น</label></li>
+                <li><label><input type="radio" name="q13" value="d"> 4 วิธี คือ แบบสะดวก เจาะจง บังเอิญ และกำหนดสัดส่วน</label></li>
+            </ul>
+            [cite_start]<div class="explanation"><b>เฉลย (b):</b> แบ่งเป็น 2 วิธีใหญ่ๆ คือ 1. การเลือกโดยใช้หลักความน่าจะเป็น (Probability Sampling) และ 2. การเลือกโดยไม่ใช้หลักความน่าจะเป็น (Non-probability Sampling) [cite: 283]</div>
+        </div>
+        <div class="question-block">
+            <p>14. [cite_start]ข้อใดคือลักษณะสำคัญที่สุดของ "Probability sampling" [cite: 284]</p>
+            <ul>
+                <li><label><input type="radio" name="q14" value="a"> เป็นวิธีที่ง่ายและประหยัดที่สุด</label></li>
+                <li><label><input type="radio" name="q14" value="b"> สมาชิกทุกหน่วยในประชากรมีโอกาสถูกเลือกเท่าเทียมกัน</label></li>
+                <li><label><input type="radio" name="q14" value="c"> ผู้วิจัยสามารถเลือกใครก็ได้ที่ตรงตามเกณฑ์</label></li>
+                <li><label><input type="radio" name="q14" value="d"> ไม่จำเป็นต้องทราบจำนวนประชากรที่แน่นอน</label></li>
+            </ul>
+            [cite_start]<div class="explanation"><b>เฉลย (b):</b> หัวใจของ Probability Sampling คือการ "สุ่ม" (Randomization) ซึ่งทำให้ทุกหน่วยมีโอกาสถูกเลือกเท่าๆ กัน และทำให้ผลลัพธ์สามารถอ้างอิงทางสถิติไปยังประชากรได้ [cite: 284]</div>
+        </div>
+        <div class="question-block">
+            <p>15. [cite_start]การจับสลากเพื่อเลือกผู้รับรางวัล ถือเป็นการสุ่มแบบใด [cite: 286, 287]</p>
+            <ul>
+                <li><label><input type="radio" name="q15" value="a"> การสุ่มอย่างง่าย (Simple random sampling)</label></li>
+                <li><label><input type="radio" name="q15" value="b"> การสุ่มอย่างเป็นระบบ (Systematic random sampling)</label></li>
+                <li><label><input type="radio" name="q15" value="c"> การสุ่มแบบแบ่งชั้น (Stratified random sampling)</label></li>
+                <li><label><input type="radio" name="q15" value="d"> การสุ่มแบบยกกลุ่ม (Cluster random sampling)</label></li>
+            </ul>
+            [cite_start]<div class="explanation"><b>เฉลย (a):</b> การจับสลากเป็นวิธีการคลาสสิกของการสุ่มอย่างง่าย ซึ่งสมาชิกทุกหน่วยมีโอกาสถูกเลือกเท่ากันทุกประการ [cite: 286, 287]</div>
+        </div>
+        <div class="question-block">
+            <p>16. หากต้องการเลือกนักเรียน 50 คนจาก 500 คน โดยการเลือกคนที่ลงท้ายด้วยเลข 5 จากรายชื่อทั้งหมด เป็นการสุ่มแบบใด</p>
+            <ul>
+                <li><label><input type="radio" name="q16" value="a"> การสุ่มอย่างง่าย</label></li>
+                <li><label><input type="radio" name="q16" value="b"> การสุ่มอย่างเป็นระบบ</label></li>
+                <li><label><input type="radio" name="q16" value="c"> การสุ่มแบบเจาะจง</label></li>
+                <li><label><input type="radio" name="q16" value="d"> การสุ่มแบบบังเอิญ</label></li>
+            </ul>
+            [cite_start]<div class="explanation"><b>เฉลย (b):</b> การเลือกโดยมีระยะห่างหรือรูปแบบที่แน่นอน (เช่น เลือกทุกๆ 10 คน) หลังจากสุ่มจุดเริ่มต้นแล้ว คือลักษณะของการสุ่มอย่างเป็นระบบ [cite: 291]</div>
+        </div>
+        <div class="question-block">
+            <p>17. [cite_start]เมื่อประชากรมีความหลากหลาย (Heterogeneous) และผู้วิจัยต้องการให้มีตัวแทนจากทุกกลุ่มลักษณะ ควรใช้วิธีการสุ่มแบบใด [cite: 292]</p>
+            <ul>
+                <li><label><input type="radio" name="q17" value="a"> การสุ่มอย่างง่าย</label></li>
+                <li><label><input type="radio" name="q17" value="b"> การสุ่มอย่างเป็นระบบ</label></li>
+                <li><label><input type="radio" name="q17" value="c"> การสุ่มแบบแบ่งชั้น</label></li>
+                <li><label><input type="radio" name="q17" value="d"> การสุ่มแบบยกกลุ่ม</label></li>
+            </ul>
+            [cite_start]<div class="explanation"><b>เฉลย (c):</b> การสุ่มแบบแบ่งชั้น (Stratified) เหมาะกับสถานการณ์นี้ เพราะเป็นการแบ่งประชากรเป็นกลุ่มย่อย (ชั้น) ตามลักษณะที่สนใจก่อน แล้วจึงสุ่มจากแต่ละชั้น เพื่อให้แน่ใจว่าได้ตัวแทนครบทุกกลุ่ม [cite: 292]</div>
+        </div>
+        <div class="question-block">
+            <p>18. [cite_start]ข้อใดคือความแตกต่างสำคัญระหว่างการสุ่มแบบแบ่งชั้น (Stratified) และแบบยกกลุ่ม (Cluster) [cite: 292, 294]</p>
+            <ul>
+                <li><label><input type="radio" name="q18" value="a"> แบบแบ่งชั้น สมาชิกในกลุ่มเหมือนกัน แต่ระหว่างกลุ่มต่างกัน / แบบยกกลุ่ม สมาชิกในกลุ่มต่างกัน แต่ระหว่างกลุ่มเหมือนกัน</label></li>
+                <li><label><input type="radio" name="q18" value="b"> แบบแบ่งชั้น สมาชิกในกลุ่มต่างกัน แต่ระหว่างกลุ่มเหมือนกัน / แบบยกกลุ่ม สมาชิกในกลุ่มเหมือนกัน แต่ระหว่างกลุ่มต่างกัน</label></li>
+                <li><label><input type="radio" name="q18" value="c"> แบบแบ่งชั้นใช้กับประชากรขนาดเล็ก แบบยกกลุ่มใช้กับประชากรขนาดใหญ่</label></li>
+                <li><label><input type="radio" name="q18" value="d"> แบบแบ่งชั้นต้องสุ่มจากทุกกลุ่ม แต่แบบยกกลุ่มสุ่มมาแค่บางกลุ่ม</label></li>
+            </ul>
+            [cite_start]<div class="explanation"><b>เฉลย (a):</b> นี่คือหัวใจของความแตกต่าง: Stratified แบ่งกลุ่มให้ข้างในเหมือนกัน (homogeneous) แต่ละกลุ่มต่างกัน แล้วสุ่มจากทุกกลุ่ม / Cluster กลุ่มต่างๆ จะคล้ายๆ กัน (homogeneous) แต่ข้างในแต่ละกลุ่มมีความหลากหลาย (heterogeneous) แล้วสุ่มมาทั้งกลุ่ม [cite: 292, 294]</div>
+        </div>
+        <div class="question-block">
+            <p>19. [cite_start]การวิจัยระดับประเทศที่ต้องสุ่มจังหวัด -> สุ่มอำเภอ -> สุ่มโรงเรียน -> สุ่มนักเรียน เป็นการสุ่มแบบใด [cite: 296]</p>
+            <ul>
+                <li><label><input type="radio" name="q19" value="a"> การสุ่มอย่างเป็นระบบ</label></li>
+                <li><label><input type="radio" name="q19" value="b"> การสุ่มแบบแบ่งชั้น</label></li>
+                <li><label><input type="radio" name="q19" value="c"> การสุ่มแบบยกกลุ่ม</label></li>
+                <li><label><input type="radio" name="q19" value="d"> การสุ่มแบบหลายขั้นตอน</label></li>
+            </ul>
+            [cite_start]<div class="explanation"><b>เฉลย (d):</b> การสุ่มที่มีการแบ่งระดับและทำการสุ่มซ้ำๆ ในแต่ละระดับจากใหญ่ไปเล็ก คือลักษณะของการสุ่มแบบหลายขั้นตอน (Multi-stage sampling) [cite: 296]</div>
+        </div>
+        <div class="question-block">
+            <p>20. [cite_start]การเลือกกลุ่มตัวอย่างโดยไม่ใช้หลักความน่าจะเป็น (Non-probability sampling) เหมาะกับงานวิจัยลักษณะใด [cite: 297]</p>
+            <ul>
+                <li><label><input type="radio" name="q20" value="a"> งานวิจัยที่ต้องการอ้างอิงผลสู่ประชากรทั้งหมดด้วยสถิติ</label></li>
+                <li><label><input type="radio" name="q20" value="b"> งานวิจัยที่ไม่สามารถหา "กรอบการสุ่ม" ที่สมบูรณ์ได้</label></li>
+                <li><label><input type="radio" name="q20" value="c"> งานวิจัยที่ต้องการความแม่นยำสูงสุด</label></li>
+                <li><label><input type="radio" name="q20" value="d"> งานวิจัยสำรวจขนาดใหญ่ระดับประเทศ</label></li>
+            </ul>
+            [cite_start]<div class="explanation"><b>เฉลย (b):</b> วิธีนี้มักถูกใช้เมื่อการทำ Probability sampling เป็นไปได้ยาก เช่น ไม่สามารถหารายชื่อประชากรทั้งหมดได้ หรือมีข้อจำกัดด้านเวลาและงบประมาณ [cite: 297]</div>
+        </div>
+        <div class="question-block">
+            <p>21. [cite_start]ผู้วิจัยไปยืนหน้ามหาวิทยาลัยแล้วสำรวจความคิดเห็นจากนิสิตคนใดก็ได้ที่เดินผ่าน เป็นการเลือกตัวอย่างแบบใด [cite: 299]</p>
+            <ul>
+                <li><label><input type="radio" name="q21" value="a"> ตามความสะดวก (Convenience sampling)</label></li>
+                <li><label><input type="radio" name="q21" value="b"> แบบเจาะจง (Purposive sampling)</label></li>
+                <li><label><input type="radio" name="q21" value="c"> แบบกำหนดสัดส่วน (Quota sampling)</label></li>
+                <li><label><input type="radio" name="q21" value="d"> แบบสุ่มอย่างง่าย (Simple random sampling)</label></li>
+            </ul>
+            [cite_start]<div class="explanation"><b>เฉลย (a):</b> การเลือกกลุ่มตัวอย่างจากคนที่เข้าถึงง่ายและสะดวกสำหรับผู้วิจัย ถือเป็นการเลือกตามความสะดวก ซึ่งอาจทำให้กลุ่มตัวอย่างไม่เป็นตัวแทนที่ดี [cite: 299]</div>
+        </div>
+        <div class="question-block">
+            <p>22. [cite_start]หากต้องการศึกษาประสบการณ์ของผู้ป่วยโรคซึมเศร้า ผู้วิจัยจึงเลือกสัมภาษณ์เฉพาะผู้ที่ได้รับการวินิจฉัยจากแพทย์ว่าเป็นโรคดังกล่าว เป็นการเลือกตัวอย่างแบบใด [cite: 300]</p>
+            <ul>
+                <li><label><input type="radio" name="q22" value="a"> ตามความสะดวก (Convenience sampling)</label></li>
+                <li><label><input type="radio" name="q22" value="b"> แบบเจาะจง (Purposive sampling)</label></li>
+                <li><label><input type="radio" name="q22" value="c"> แบบบังเอิญ (Accidental sampling)</label></li>
+                <li><label><input type="radio" name="q22" value="d"> แบบกำหนดสัดส่วน (Quota sampling)</label></li>
+            </ul>
+            [cite_start]<div class="explanation"><b>เฉลย (b):</b> การเลือกกลุ่มตัวอย่างโดยชี้เฉพาะลงไปตามคุณสมบัติที่ต้องการศึกษาโดยตรง คือลักษณะของการเลือกแบบเจาะจง [cite: 300]</div>
+        </div>
+        <div class="question-block">
+            <p>23. [cite_start]การสำรวจความคิดเห็นของผู้ที่ "บังเอิญ" เข้ามาชมงานนิทรรศการศิลปะ เป็นการเลือกตัวอย่างแบบใด [cite: 301]</p>
+            <ul>
+                <li><label><input type="radio" name="q23" value="a"> แบบเจาะจง</label></li>
+                <li><label><input type="radio" name="q23" value="b"> แบบบังเอิญ</label></li>
+                <li><label><input type="radio" name="q23" value="c"> ตามความสะดวก</label></li>
+                <li><label><input type="radio" name="q23" value="d"> แบบกำหนดสัดส่วน</label></li>
+            </ul>
+            [cite_start]<div class="explanation"><b>เฉลย (b):</b> เมื่อกลุ่มตัวอย่างเกิดขึ้นจากปรากฏการณ์หรือสถานการณ์ที่ผู้วิจัยไม่ได้กำหนดไว้ล่วงหน้า แต่ขึ้นอยู่กับว่าใครจะเข้ามาในสถานการณ์นั้นๆ จะเรียกว่าแบบบังเอิญ [cite: 301]</div>
+        </div>
+        <div class="question-block">
+            <p>24. [cite_start]ผู้วิจัยต้องการสำรวจนิสิต 100 คน โดยกำหนดว่าต้องเป็นชาย 40 คน และหญิง 60 คน แล้วจึงไปเลือกใครก็ได้ให้ครบตามจำนวนนี้ เป็นการเลือกตัวอย่างแบบใด [cite: 302]</p>
+            <ul>
+                <li><label><input type="radio" name="q24" value="a"> แบบแบ่งชั้น</label></li>
+                <li><label><input type="radio" name="q24" value="b"> แบบยกกลุ่ม</label></li>
+                <li><label><input type="radio" name="q24" value="c"> แบบกำหนดสัดส่วน</label></li>
+                <li><label><input type="radio" name="q24" value="d"> แบบเจาะจง</label></li>
+            </ul>
+            [cite_start]<div class="explanation"><b>เฉลย (c):</b> การกำหนดจำนวน (โควตา) ของกลุ่มตัวอย่างตามคุณลักษณะที่สนใจ (เช่น เพศ) แล้วใช้วิธีการที่ไม่ใช่การสุ่ม (เช่น ตามความสะดวก) เพื่อเลือกคนให้ครบตามโควตานั้น คือการเลือกแบบกำหนดสัดส่วน [cite: 302]</div>
+        </div>
+        <div class="question-block">
+            <p>25. [cite_start]ข้อใดคือข้อเสียเปรียบที่สำคัญที่สุดของการเลือกกลุ่มตัวอย่างโดยไม่ใช้หลักความน่าจะเป็น [cite: 299]</p>
+            <ul>
+                <li><label><input type="radio" name="q25" value="a"> มีขั้นตอนที่ซับซ้อนและใช้เวลานาน</label></li>
+                <li><label><input type="radio" name="q25" value="b"> มีโอกาสสูงที่จะได้กลุ่มตัวอย่างที่มีความลำเอียง (Biased)</label></li>
+                <li><label><input type="radio" name="q25" value="c"> ต้องใช้งบประมาณสูงมาก</label></li>
+                <li><label><input type="radio" name="q25" value="d"> ไม่สามารถใช้กับการวิจัยเชิงคุณภาพได้</label></li>
+            </ul>
+            [cite_start]<div class="explanation"><b>เฉลย (b):</b> เนื่องจากไม่ได้ใช้การสุ่ม จึงมีความเสี่ยงสูงที่ผู้วิจัยจะเลือกกลุ่มตัวอย่างที่มีลักษณะไม่เป็นตัวแทนของประชากรทั้งหมด ซึ่งนำไปสู่ผลการวิจัยที่ลำเอียง [cite: 299]</div>
+        </div>
+        <div class="question-block">
+            <p>26. [cite_start]การกำหนดขนาดกลุ่มตัวอย่างมีจุดมุ่งหมายเพื่อให้ได้กลุ่มตัวอย่างที่มีคุณสมบัติใด [cite: 303]</p>
+            <ul>
+                <li><label><input type="radio" name="q26" value="a"> มีความเป็นตัวแทน (Representativeness)</label></li>
+                <li><label><input type="radio" name="q26" value="b"> มีจำนวนเพียงพอ (Sufficiency)</label></li>
+                <li><label><input type="radio" name="q26" value="c"> ปราศจากอคติ (Unbiased)</label></li>
+                <li><label><input type="radio" name="q26" value="d"> มีความหลากหลาย (Heterogeneity)</label></li>
+            </ul>
+            [cite_start]<div class="explanation"><b>เฉลย (b):</b> การกำหนดขนาดกลุ่มตัวอย่างเป็นเรื่องของ "จำนวน" ที่ต้องมีมากพอสำหรับการวิเคราะห์และสรุปผลทางสถิติ ซึ่งตรงกับหลักการความเพียงพอ [cite: 303]</div>
+        </div>
+        <div class="question-block">
+            <p>27. [cite_start]ถ้าประชากรมีลักษณะเหมือนกันมาก (Homogeneous) ขนาดกลุ่มตัวอย่างควรจะเป็นอย่างไร เมื่อเทียบกับประชากรที่ต่างกันมาก (Heterogeneous) [cite: 304]</p>
+            <ul>
+                <li><label><input type="radio" name="q27" value="a"> ใช้ขนาดกลุ่มตัวอย่างน้อยกว่า</label></li>
+                <li><label><input type="radio" name="q27" value="b"> ใช้ขนาดกลุ่มตัวอย่างมากกว่า</label></li>
+                <li><label><input type="radio" name="q27" value="c"> ใช้ขนาดกลุ่มตัวอย่างเท่ากัน</label></li>
+                <li><label><input type="radio" name="q27" value="d"> ไม่มีความสัมพันธ์กัน</label></li>
+            </ul>
+            [cite_start]<div class="explanation"><b>เฉลย (a):</b> หากประชากรมีความคล้ายคลึงกันมาก การสุ่มตัวอย่างมาจำนวนไม่มากก็สามารถเป็นตัวแทนที่ดีได้แล้ว แต่ถ้าประชากรมีความหลากหลายสูง ต้องใช้ขนาดตัวอย่างที่ใหญ่ขึ้นเพื่อเก็บความหลากหลายนั้นให้ครบถ้วน [cite: 304]</div>
+        </div>
+        <div class="question-block">
+            <p>28. [cite_start]งานวิจัยประเภทใดที่มักจะใช้ขนาดกลุ่มตัวอย่างน้อยกว่า เนื่องจากมีการควบคุมตัวแปรที่ดี [cite: 305]</p>
+            <ul>
+                <li><label><input type="radio" name="q28" value="a"> การวิจัยเชิงสำรวจ (Survey research)</label></li>
+                <li><label><input type="radio" name="q28" value="b"> การวิจัยเชิงทดลอง (Experimental research)</label></li>
+                <li><label><input type="radio" name="q28" value="c"> การวิจัยเชิงพรรณนา (Descriptive research)</label></li>
+                <li><label><input type="radio" name="q28" value="d"> การวิจัยเชิงสหสัมพันธ์ (Correlational research)</label></li>
+            </ul>
+            [cite_start]<div class="explanation"><b>เฉลย (b):</b> การวิจัยเชิงทดลองมีการควบคุมตัวแปรแทรกซ้อนอย่างรัดกุม ทำให้ความแปรปรวนในข้อมูลลดลง จึงไม่จำเป็นต้องใช้กลุ่มตัวอย่างขนาดใหญ่เท่ากับการวิจัยเชิงสำรวจที่ไม่สามารถควบคุมปัจจัยต่างๆ ได้ [cite: 305]</div>
+        </div>
+        <div class="question-block">
+            <p>29. [cite_start]ระดับความคลาดเคลื่อนที่ยอมรับได้ (e) ในงานวิจัยทางสังคมศาสตร์ส่วนใหญ่อยู่ที่เท่าใด [cite: 307]</p>
+            <ul>
+                <li><label><input type="radio" name="q29" value="a"> 1% (0.01)</label></li>
+                <li><label><input type="radio" name="q29" value="b"> 5% (0.05)</label></li>
+                <li><label><input type="radio" name="q29" value="c"> 10% (0.10)</label></li>
+                <li><label><input type="radio" name="q29" value="d"> 0.5% (0.005)</label></li>
+            </ul>
+            [cite_start]<div class="explanation"><b>เฉลย (b):</b> ระดับ 5% หรือ 0.05 เป็นมาตรฐานที่นิยมใช้กันอย่างแพร่หลายในการวิจัยทางสังคมศาสตร์และพฤติกรรมศาสตร์ [cite: 307]</div>
+        </div>
+        <div class="question-block">
+            <p>30. [cite_start]ถ้าผู้วิจัยต้องการให้งานวิจัยมีความคลาดเคลื่อนน้อยลง (เช่น จาก 5% เป็น 1%) ขนาดกลุ่มตัวอย่างที่ต้องใช้จะเป็นอย่างไร [cite: 307]</p>
+            <ul>
+                <li><label><input type="radio" name="q30" value="a"> ต้องใช้ขนาดกลุ่มตัวอย่างมากขึ้น</label></li>
+                <li><label><input type="radio" name="q30" value="b"> ต้องใช้ขนาดกลุ่มตัวอย่างน้อยลง</label></li>
+                <li><label><input type="radio" name="q30" value="c"> ใช้ขนาดกลุ่มตัวอย่างเท่าเดิม</label></li>
+                <li><label><input type="radio" name="q30" value="d"> ขึ้นอยู่กับประเภทงานวิจัย</label></li>
+            </ul>
+            [cite_start]<div class="explanation"><b>เฉลย (a):</b> ยิ่งต้องการความแม่นยำสูง (ความคลาดเคลื่อนต่ำ) ก็ยิ่งต้องใช้ขนาดกลุ่มตัวอย่างที่ใหญ่ขึ้น เพื่อให้ผลลัพธ์มีความน่าเชื่อถือมากขึ้น [cite: 307]</div>
+        </div>
+        <div class="question-block">
+            <p>31. [cite_start]ข้อใดไม่ใช่วิธีการกำหนดขนาดกลุ่มตัวอย่างตามที่ระบุในเอกสาร [cite: 309, 310]</p>
+            <ul>
+                <li><label><input type="radio" name="q31" value="a"> การคำนวณจากสูตร</label></li>
+                <li><label><input type="radio" name="q31" value="b"> การเปิดตารางสำเร็จรูป</label></li>
+                <li><label><input type="radio" name="q31" value="c"> การใช้โปรแกรมคอมพิวเตอร์ เช่น G*Power</label></li>
+                <li><label><input type="radio" name="q31" value="d"> การกำหนดตามความเห็นของผู้เชี่ยวชาญ</label></li>
+            </ul>
+            [cite_start]<div class="explanation"><b>เฉลย (d):</b> แม้ในทางปฏิบัติอาจมีการปรึกษาผู้เชี่ยวชาญ แต่ในเอกสารได้ระบุ 3 วิธีหลัก คือ ใช้สูตร, ใช้ตาราง และใช้โปรแกรม [cite: 309, 310]</div>
+        </div>
+        <div class="question-block">
+            <p>32. [cite_start]สูตรของ Yamane ใช้สำหรับทำอะไร [cite: 311]</p>
+            <ul>
+                <li><label><input type="radio" name="q32" value="a"> คำนวณค่าเฉลี่ยของประชากร</label></li>
+                <li><label><input type="radio" name="q32" value="b"> คำนวณหาขนาดของกลุ่มตัวอย่าง</label></li>
+                <li><label><input type="radio" name="q32" value="c"> ทดสอบสมมติฐานทางสถิติ</label></li>
+                <li><label><input type="radio" name="q32" value="d"> เลือกว่าจะใช้การสุ่มแบบใด</label></li>
+            </ul>
+            [cite_start]<div class="explanation"><b>เฉลย (b):</b> สูตรของ Yamane เป็นสูตรที่นิยมใช้ในการคำนวณหาขนาดกลุ่มตัวอย่าง (n) เมื่อทราบจำนวนประชากร (N) และกำหนดระดับความคลาดเคลื่อน (e) [cite: 311]</div>
+        </div>
+        <div class="question-block">
+            <p>33. [cite_start]ในสูตรของ Yamane, n = N / (1 + Ne²), ตัวอักษร 'e' หมายถึงอะไร [cite: 311]</p>
+            <ul>
+                <li><label><input type="radio" name="q33" value="a"> ขนาดของประชากร</label></li>
+                <li><label><input type="radio" name="q33" value="b"> ขนาดของกลุ่มตัวอย่าง</label></li>
+                <li><label><input type="radio" name="q33" value="c"> ระดับความคลาดเคลื่อนที่ยอมให้เกิดขึ้นได้</label></li>
+                <li><label><input type="radio" name="q33" value="d"> จำนวนสมาชิกในกลุ่มตัวอย่าง</label></li>
+            </ul>
+            [cite_start]<div class="explanation"><b>เฉลย (c):</b> 'e' ย่อมาจาก error ซึ่งคือระดับความคลาดเคลื่อนที่ผู้วิจัยยอมรับได้ เช่น 0.05 [cite: 311]</div>
+        </div>
+        <div class="question-block">
+            <p>34. [cite_start]หากประชากรคือ "ปลาในมหาสมุทรแปซิฟิก" จะจัดเป็นประชากรประเภทใด [cite: 226]</p>
+            <ul>
+                <li><label><input type="radio" name="q34" value="a"> ประชากรจำกัด (Finite population)</label></li>
+                <li><label><input type="radio" name="q34" value="b"> ประชากรไม่จำกัด (Infinite population)</label></li>
+                <li><label><input type="radio" name="q34" value="c"> ประชากรเป้าหมาย (Target population)</label></li>
+                <li><label><input type="radio" name="q34" value="d"> ประชากรตัวอย่าง (Sample population)</label></li>
+            </ul>
+            [cite_start]<div class="explanation"><b>เฉลย (b):</b> ประชากรไม่จำกัดคือประชากรที่มีจำนวนมากจนไม่สามารถนับจำนวนที่แน่นอนได้ เช่น ปลาในมหาสมุทร [cite: 226]</div>
+        </div>
+        <div class="question-block">
+            <p>35. [cite_start]การใช้ "ตารางเลขสุ่ม" (Table of random numbers) เป็นส่วนหนึ่งของการสุ่มแบบใด [cite: 288]</p>
+            <ul>
+                <li><label><input type="radio" name="q35" value="a"> การสุ่มอย่างง่าย</label></li>
+                <li><label><input type="radio" name="q35" value="b"> การสุ่มอย่างเป็นระบบ</label></li>
+                <li><label><input type="radio" name="q35" value="c"> การสุ่มแบบแบ่งชั้น</label></li>
+                <li><label><input type="radio" name="q35" value="d"> การสุ่มแบบเจาะจง</label></li>
+            </ul>
+            [cite_start]<div class="explanation"><b>เฉลย (a):</b> การใช้ตารางเลขสุ่มเป็นหนึ่งใน 3 วิธีของการสุ่มอย่างง่าย (นอกเหนือจากการจับสลากและการใช้คอมพิวเตอร์) เพื่อให้ทุกหน่วยมีโอกาสถูกเลือกเท่ากัน [cite: 288]</div>
+        </div>
+        <div class="question-block">
+            <p>36. [cite_start]เหตุใดผลการวิจัยที่ใช้ Probability sampling จึงสามารถสรุปอ้างอิงไปยังประชากรได้ [cite: 284]</p>
+            <ul>
+                <li><label><input type="radio" name="q36" value="a"> เพราะเป็นวิธีที่ง่ายที่สุด</label></li>
+                <li><label><input type="radio" name="q36" value="b"> เพราะใช้ขนาดกลุ่มตัวอย่างใหญ่เสมอ</label></li>
+                <li><label><input type="radio" name="q36" value="c"> เพราะอาศัยหลักความน่าจะเป็นเช่นเดียวกับสถิติอ้างอิง</label></li>
+                <li><label><input type="radio" name="q36" value="d"> เพราะผู้วิจัยเลือกกลุ่มตัวอย่างด้วยตนเอง</label></li>
+            </ul>
+            [cite_start]<div class="explanation"><b>เฉลย (c):</b> การสุ่มที่อาศัยหลักความน่าจะเป็นทำให้กลุ่มตัวอย่างเป็นตัวแทนที่ดีของประชากร ซึ่งเป็นเงื่อนไขสำคัญของการใช้สถิติอ้างอิง (Inferential Statistics) เพื่อสรุปผลกลับไปยังประชากร [cite: 284]</div>
+        </div>
+        <div class="question-block">
+            <p>37. [cite_start]"หน่วยการสุ่ม" (Sampling unit) คืออะไร [cite: 274]</p>
+            <ul>
+                <li><label><input type="radio" name="q37" value="a"> สมาชิกแต่ละหน่วยที่ถูกเลือกมาเป็นกลุ่มตัวอย่าง</label></li>
+                <li><label><input type="radio" name="q37" value="b"> เกณฑ์ที่ใช้ในการคัดเลือกกลุ่มตัวอย่าง</label></li>
+                <li><label><input type="radio" name="q37" value="c"> หน่วยของสมาชิกในประชากรที่ใช้ในการสุ่ม อาจเป็นรายบุคคลหรือกลุ่มก็ได้</label></li>
+                <li><label><input type="radio" name="q37" value="d"> จำนวนกลุ่มตัวอย่างทั้งหมด</label></li>
+            </ul>
+            [cite_start]<div class="explanation"><b>เฉลย (c):</b> หน่วยการสุ่มคือหน่วยพื้นฐานที่ใช้ในกระบวนการสุ่ม อาจจะเป็นตัวบุคคลโดยตรง (เช่น นักเรียน) หรือเป็นกลุ่ม (เช่น ห้องเรียน) ก็ได้ [cite: 274]</div>
+        </div>
+        <div class="question-block">
+            <p>38. [cite_start]การสุ่มแบบใดที่ต้องทำการแบ่งประชากรเป็น "ชั้น" (Strata) ก่อน [cite: 292]</p>
+            <ul>
+                <li><label><input type="radio" name="q38" value="a"> การสุ่มอย่างง่าย</label></li>
+                <li><label><input type="radio" name="q38" value="b"> การสุ่มอย่างเป็นระบบ</label></li>
+                <li><label><input type="radio" name="q38" value="c"> การสุ่มแบบแบ่งชั้น</label></li>
+                <li><label><input type="radio" name="q38" value="d"> การสุ่มแบบยกกลุ่ม</label></li>
+            </ul>
+            [cite_start]<div class="explanation"><b>เฉลย (c):</b> ชื่อของวิธีก็บอกอยู่แล้วว่าต้องมีการแบ่ง "ชั้น" (Stratified) ซึ่งแต่ละชั้นจะมีความเป็นเอกพันธ์ (Homogeneous) ภายใน [cite: 292]</div>
+        </div>
+        <div class="question-block">
+            <p>39. หากต้องการสุ่มตัวอย่างห้องเรียนจากโรงเรียนแห่งหนึ่ง โดยแต่ละห้องเรียนมีความสามารถของนักเรียนคละกัน (เก่ง-กลาง-อ่อน) แต่ทุกห้องเรียนมีลักษณะโดยรวมคล้ายกัน ควรใช้วิธีสุ่มแบบใด</p>
+            <ul>
+                <li><label><input type="radio" name="q39" value="a"> การสุ่มอย่างง่าย</label></li>
+                <li><label><input type="radio" name="q39" value="b"> การสุ่มอย่างเป็นระบบ</label></li>
+                <li><label><input type="radio" name="q39" value="c"> การสุ่มแบบแบ่งชั้น</label></li>
+                <li><label><input type="radio" name="q39" value="d"> การสุ่มแบบยกกลุ่ม</label></li>
+            </ul>
+            [cite_start]<div class="explanation"><b>เฉลย (d):</b> สถานการณ์นี้ตรงกับหลักการของ Cluster sampling ที่หน่วยการสุ่ม (ห้องเรียน) มีลักษณะคล้ายกัน แต่สมาชิกภายใน (นักเรียน) มีความหลากหลาย แล้วผู้วิจัยก็สุ่มเลือกมาทั้งกลุ่ม (ห้องเรียน) [cite: 294]</div>
+        </div>
+        <div class="question-block">
+            <p>40. [cite_start]ปัจจัยใดต่อไปนี้ที่ผู้วิจัย "ไม่สามารถ" ควบคุมได้โดยตรงในการกำหนดขนาดกลุ่มตัวอย่าง [cite: 304, 308]</p>
+            <ul>
+                <li><label><input type="radio" name="q40" value="a"> ระดับความคลาดเคลื่อนที่ยอมรับได้</label></li>
+                <li><label><input type="radio" name="q40" value="b"> งบประมาณและเวลา</label></li>
+                <li><label><input type="radio" name="q40" value="c"> ลักษณะความหลากหลายของประชากร</label></li>
+                <li><label><input type="radio" name="q40" value="d"> วิธีการเลือกกลุ่มตัวอย่าง</label></li>
+            </ul>
+            [cite_start]<div class="explanation"><b>เฉลย (c):</b> ผู้วิจัยสามารถกำหนดระดับความคลาดเคลื่อน, วางแผนงบประมาณ, และเลือกวิธีสุ่มได้ แต่ไม่สามารถเปลี่ยนแปลงลักษณะความหลากหลายที่มีอยู่แล้วตามธรรมชาติของประชากรได้ [cite: 304, 308]</div>
+        </div>
+        <div class="question-block">
+            <p>41. [cite_start]"Biased" sample หมายถึงอะไร [cite: 255, 299]</p>
+            <ul>
+                <li><label><input type="radio" name="q41" value="a"> กลุ่มตัวอย่างที่มีขนาดเล็กเกินไป</label></li>
+                <li><label><input type="radio" name="q41" value="b"> กลุ่มตัวอย่างที่มีความลำเอียง ไม่เป็นตัวแทนของประชากร</label></li>
+                <li><label><input type="radio" name="q41" value="c"> กลุ่มตัวอย่างที่เลือกโดยใช้การสุ่ม</label></li>
+                <li><label><input type="radio" name="q41" value="d"> กลุ่มตัวอย่างที่ตอบแบบสอบถามไม่ครบ</label></li>
+            </ul>
+            [cite_start]<div class="explanation"><b>เฉลย (b):</b> กลุ่มตัวอย่างที่มีความลำเอียง (Biased) คือกลุ่มตัวอย่างที่มีคุณลักษณะแตกต่างไปจากประชากรโดยรวม ซึ่งมักเกิดจากการเลือกตัวอย่างที่ไม่ดี [cite: 255, 299]</div>
+        </div>
+        <div class="question-block">
+            <p>42. [cite_start]การเลือกกลุ่มตัวอย่างแบบกำหนดสัดส่วน (Quota) กับแบบแบ่งชั้น (Stratified) เหมือนกันในขั้นตอนใด [cite: 292, 302]</p>
+            <ul>
+                <li><label><input type="radio" name="q42" value="a"> ขั้นตอนการสุ่มสมาชิกจากแต่ละกลุ่มย่อย</label></li>
+                <li><label><input type="radio" name="q42" value="b"> ขั้นตอนการแบ่งประชากรออกเป็นกลุ่มย่อยตามคุณลักษณะ</label></li>
+                <li><label><input type="radio" name="q42" value="c"> ขั้นตอนการจัดทำกรอบการสุ่ม</label></li>
+                <li><label><input type="radio" name="q42" value="d"> ไม่มี่ขั้นตอนใดที่เหมือนกันเลย</label></li>
+            </ul>
+            [cite_start]<div class="explanation"><b>เฉลย (b):</b> ทั้งสองวิธีเริ่มต้นด้วยการแบ่งประชากรเป็นกลุ่มย่อยเหมือนกัน แต่ต่างกันที่ขั้นตอนสุดท้าย โดย Stratified จะ "สุ่ม" จากแต่ละกลุ่ม แต่ Quota จะ "เลือก" แบบไม่สุ่ม (เช่น ตามสะดวก) ให้ครบตามจำนวน [cite: 292, 302]</div>
+        </div>
+        <div class="question-block">
+            <p>43. [cite_start]ถ้าขนาดประชากรมีขนาดใหญ่มาก ขนาดกลุ่มตัวอย่างควรจะเป็นอย่างไร [cite: 306]</p>
+            <ul>
+                <li><label><input type="radio" name="q43" value="a"> ควรใช้กลุ่มตัวอย่างจำนวนมาก</label></li>
+                <li><label><input type="radio" name="q43" value="b"> ควรใช้กลุ่มตัวอย่างจำนวนน้อย</label></li>
+                <li><label><input type="radio" name="q43" value="c"> ไม่เกี่ยวกับขนาดประชากร</label></li>
+                <li><label><input type="radio" name="q43" value="d"> ควรใช้ประชากรทั้งหมด ไม่ต้องมีกลุ่มตัวอย่าง</label></li>
+            </ul>
+            [cite_start]<div class="explanation"><b>เฉลย (a):</b> โดยทั่วไป ประชากรขนาดใหญ่มักมีความหลากหลายสูง จึงควรใช้กลุ่มตัวอย่างจำนวนมากเพื่อให้แน่ใจว่าเป็นตัวแทนที่ดี [cite: 306]</div>
+        </div>
+        <div class="question-block">
+            <p>44. [cite_start]ตารางสำเร็จรูปของ Krejcie & Morgan ใช้เพื่อวัตถุประสงค์ใด [cite: 313]</p>
+            <ul>
+                <li><label><input type="radio" name="q44" value="a"> เปรียบเทียบวิธีสุ่มแต่ละแบบ</label></li>
+                <li><label><input type="radio" name="q44" value="b"> กำหนดขนาดกลุ่มตัวอย่างเมื่อทราบขนาดประชากร</label></li>
+                <li><label><input type="radio" name="q44" value="c"> คำนวณค่าทางสถิติ</label></li>
+                <li><label><input type="radio" name="q44" value="d"> สร้างกรอบการสุ่ม</label></li>
+            </ul>
+            [cite_start]<div class="explanation"><b>เฉลย (b):</b> เป็นตารางที่ช่วยให้ผู้วิจัยสามารถหาขนาดกลุ่มตัวอย่างที่เหมาะสมได้อย่างรวดเร็ว โดยดูจากขนาดประชากรทั้งหมด [cite: 313]</div>
+        </div>
+        <div class="question-block">
+            <p>45. [cite_start]การสุ่มแบบใดที่ "ไม่" รับประกันว่าสมาชิกทุกหน่วยมีโอกาสถูกเลือกเท่ากัน [cite: 297]</p>
+            <ul>
+                <li><label><input type="radio" name="q45" value="a"> การสุ่มอย่างง่าย</label></li>
+                <li><label><input type="radio" name="q45" value="b"> การสุ่มแบบแบ่งชั้น</label></li>
+                <li><label><input type="radio" name="q45" value="c"> การสุ่มแบบเจาะจง</label></li>
+                <li><label><input type="radio" name="q45" value="d"> การสุ่มอย่างเป็นระบบ</label></li>
+            </ul>
+            [cite_start]<div class="explanation"><b>เฉลย (c):</b> การสุ่มแบบเจาะจงเป็นวิธีที่ไม่ใช้หลักความน่าจะเป็น ซึ่งหมายความว่าโอกาสของสมาชิกแต่ละหน่วยในการถูกเลือกไม่เท่ากัน ขึ้นอยู่กับดุลยพินิจของผู้วิจัย [cite: 297, 300]</div>
+        </div>
+        <div class="question-block">
+            <p>46. [cite_start]ข้อใดคือขั้นตอนที่ 6 ของกระบวนการเลือกกลุ่มตัวอย่าง [cite: 280]</p>
+            <ul>
+                <li><label><input type="radio" name="q46" value="a"> กำหนดขนาดกลุ่มตัวอย่าง</label></li>
+                <li><label><input type="radio" name="q46" value="b"> การวางแผนการเลือกกลุ่มตัวอย่าง</label></li>
+                <li><label><input type="radio" name="q46" value="c"> การเลือกกลุ่มตัวอย่าง</label></li>
+                <li><label><input type="radio" name="q46" value="d"> กำหนดกรอบการสุ่ม</label></li>
+            </ul>
+            [cite_start]<div class="explanation"><b>เฉลย (b):</b> ขั้นตอนที่ 6 คือการวางแผนหรือออกแบบวิธีการเลือกกลุ่มตัวอย่าง (Sampling design) ว่าจะใช้เทคนิคใดในการสุ่ม [cite: 280]</div>
+        </div>
+        <div class="question-block">
+            <p>47. [cite_start]การใช้คอมพิวเตอร์สร้างเลขสุ่ม (Random Number Generator) เป็นวิธีการหนึ่งของการสุ่มแบบใด [cite: 290]</p>
+            <ul>
+                <li><label><input type="radio" name="q47" value="a"> การสุ่มอย่างง่าย (Simple random sampling)</label></li>
+                <li><label><input type="radio" name="q47" value="b"> การสุ่มอย่างเป็นระบบ (Systematic random sampling)</label></li>
+                <li><label><input type="radio" name="q47" value="c"> การสุ่มแบบยกกลุ่ม (Cluster random sampling)</label></li>
+                <li><label><input type="radio" name="q47" value="d"> การสุ่มแบบหลายขั้นตอน (Multi-stage random sampling)</label></li>
+            </ul>
+            [cite_start]<div class="explanation"><b>เฉลย (a):</b> เป็นวิธีการสุ่มอย่างง่ายที่ทันสมัยและมีประสิทธิภาพสำหรับประชากรจำนวนมาก [cite: 290]</div>
+        </div>
+        <div class="question-block">
+            <p>48. [cite_start]หากกลุ่มตัวอย่างมีขนาดไม่เพียงพอ จะส่งผลเสียต่อการวิจัยอย่างไร [cite: 257]</p>
+            <ul>
+                <li><label><input type="radio" name="q48" value="a"> ทำให้ไม่สามารถสรุปอ้างอิงไปสู่ประชากรได้อย่างน่าเชื่อถือ</label></li>
+                <li><label><input type="radio" name="q48" value="b"> ทำให้การเก็บข้อมูลยากลำบากขึ้น</label></li>
+                <li><label><input type="radio" name="q48" value="c"> ทำให้เกิดความลำเอียงในการเลือกตัวอย่าง</label></li>
+                <li><label><input type="radio" name="q48" value="d"> ทำให้ต้องใช้งบประมาณมากขึ้น</label></li>
+            </ul>
+            [cite_start]<div class="explanation"><b>เฉลย (a):</b> ขนาดตัวอย่างที่น้อยเกินไปจะทำให้ผลการทดสอบทางสถิติไม่มีกำลัง (Power) เพียงพอ และไม่สามารถสรุปอ้างอิงผลไปยังประชากรได้อย่างมั่นใจ [cite: 257]</div>
+        </div>
+        <div class="question-block">
+            <p>49. [cite_start]อะไรคือเหตุผลหลักที่ต้องมีการนิยามประชากรที่จะศึกษาให้ชัดเจน (ขั้นตอนที่ 2) [cite: 272]</p>
+            <ul>
+                <li><label><input type="radio" name="q49" value="a"> เพื่อให้ทราบขนาดกลุ่มตัวอย่างที่แน่นอน</label></li>
+                <li><label><input type="radio" name="q49" value="b"> เพื่อให้สามารถกำหนดขอบเขตและคุณลักษณะของกลุ่มที่ต้องการศึกษาได้ถูกต้อง</label></li>
+                <li><label><input type="radio" name="q49" value="c"> เพื่อให้ง่ายต่อการคำนวณทางสถิติ</label></li>
+                <li><label><input type="radio" name="q49" value="d"> เพื่อให้สอดคล้องกับงบประมาณที่มี</label></li>
+            </ul>
+            [cite_start]<div class="explanation"><b>เฉลย (b):</b> การนิยามประชากรให้ชัดเจนช่วยให้ผู้วิจัยรู้ว่าใครคือกลุ่มเป้าหมาย มีขอบเขตแค่ไหน เพื่อที่จะสร้างกรอบการสุ่มและเลือกตัวอย่างได้ตรงประเด็น [cite: 272]</div>
+        </div>
+        <div class="question-block">
+            <p>50. [cite_start]โปรแกรม G*Power ใช้สำหรับทำอะไร [cite: 310]</p>
+            <ul>
+                <li><label><input type="radio" name="q50" value="a"> วิเคราะห์ข้อมูลทางสถิติ เช่น t-test, ANOVA</label></li>
+                <li><label><input type="radio" name="q50" value="b"> สุ่มตัวอย่างจากรายชื่อประชากร</label></li>
+                <li><label><input type="radio" name="q50" value="c"> คำนวณหาขนาดกลุ่มตัวอย่างที่เหมาะสม</label></li>
+                <li><label><input type="radio" name="q50" value="d"> สร้างตารางเลขสุ่ม</label></li>
+            </ul>
+            [cite_start]<div class="explanation"><b>เฉลย (c):</b> G*Power เป็นโปรแกรมคอมพิวเตอร์ที่ช่วยในการคำนวณขนาดกลุ่มตัวอย่าง โดยพิจารณาจากค่าทางสถิติที่เกี่ยวข้อง เช่น power of test, effect size และ alpha [cite: 310]</div>
+        </div>
+    </form>
+    <div class="button-container">
+        <button type="button" onclick="checkAnswers()">ตรวจคำตอบและดูคำอธิบาย</button>
+    </div>
+    <div id="results"></div>
+</div>
+
+<script>
+    const correctAnswers = {
+        q1: 'b', q2: 'c', q3: 'b', q4: 'b', q5: 'a', q6: 'b', q7: 'a', q8: 'c', q9: 'b', q10: 'd',
+        q11: 'b', q12: 'b', q13: 'b', q14: 'b', q15: 'a', q16: 'b', q17: 'c', q18: 'a', q19: 'd', q20: 'b',
+        q21: 'a', q22: 'b', q23: 'b', q24: 'c', q25: 'b', q26: 'b', q27: 'a', q28: 'b', q29: 'b', q30: 'a',
+        q31: 'd', q32: 'b', q33: 'c', q34: 'b', q35: 'a', q36: 'c', q37: 'c', q38: 'c', q39: 'd', q40: 'c',
+        q41: 'b', q42: 'b', q43: 'a', q44: 'b', q45: 'c', q46: 'b', q47: 'a', q48: 'a', q49: 'b', q50: 'c'
+    };
+
+    function checkAnswers() {
+        const quizForm = document.getElementById('quizForm');
+        const resultsContainer = document.getElementById('results');
+        let score = 0;
+        const totalQuestions = Object.keys(correctAnswers).length;
+
+        // Reset previous styles
+        const allQuestions = document.querySelectorAll('.question-block li');
+        allQuestions.forEach(item => {
+            item.classList.remove('correct', 'incorrect');
+        });
+
+        for (let i = 1; i <= totalQuestions; i++) {
+            const questionName = 'q' + i;
+            const selectedOption = quizForm.querySelector(`input[name="${questionName}"]:checked`);
+            const explanationDiv = quizForm.querySelector(`input[name="${questionName}"]`).closest('.question-block').querySelector('.explanation');
+            
+            explanationDiv.style.display = 'block'; // Show explanation
+
+            if (selectedOption) {
+                const parentLi = selectedOption.parentElement.parentElement;
+                if (selectedOption.value === correctAnswers[questionName]) {
+                    score++;
+                    parentLi.classList.add('correct');
+                } else {
+                    parentLi.classList.add('incorrect');
+                    // Highlight the correct answer
+                    const correctInput = quizForm.querySelector(`input[name="${questionName}"][value="${correctAnswers[questionName]}"]`);
+                    if (correctInput) {
+                        correctInput.parentElement.parentElement.classList.add('correct');
+                    }
+                }
+            } else {
+                 // If no answer selected, just highlight the correct one
+                 const correctInput = quizForm.querySelector(`input[name="${questionName}"][value="${correctAnswers[questionName]}"]`);
+                 if (correctInput) {
+                    correctInput.parentElement.parentElement.classList.add('correct');
+                }
+            }
+        }
+
+        resultsContainer.innerHTML = `คุณได้ ${score} คะแนน จากทั้งหมด ${totalQuestions} คะแนน`;
+        resultsContainer.style.display = 'block';
+    }
+</script>
+
+</body>
+</html>
